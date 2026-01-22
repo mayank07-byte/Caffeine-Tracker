@@ -1,0 +1,36 @@
+[{
+  "_id": {
+    "$oid": "6907991b323659c51d02f99b"
+  },
+  "student": "Aman",
+  "drink": "Coffee",
+  "cups": 2,
+  "date": "2025-10-29"
+},
+{
+  "_id": {
+    "$oid": "69079960323659c51d02f99d"
+  },
+  "student": "Neha",
+  "drink": "Green Tea",
+  "cups": 1,
+  "date": "2025-10-28"
+},
+{
+  "_id": {
+    "$oid": "69079973323659c51d02f99f"
+  },
+  "student": "Rohit",
+  "drink": "Espresso",
+  "cups": 3,
+  "date": "2025-10-30"
+},
+{
+  "_id": {
+    "$oid": "69079984323659c51d02f9a1"
+  },
+  "student": "Simran",
+  "drink": "Cold Coffee",
+  "cups": 1,
+  "date": "2025-11-01"
+}]
